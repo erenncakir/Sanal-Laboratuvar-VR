@@ -1,0 +1,150 @@
+
+<talimatlar>
+  <giris>
+    <aciklama>
+      Sanal mikrobiyoloji laboratuvar çalışma ortamına hoşgeldiniz.
+      Deneylerimiz: kan testi, pcr testi, basit boyama, gram boyama, spor boyama ve mantar boyamadır.
+      Bu çalışmamız kan testi ve pcr testiyle örneklendirilmiştir.
+      Deneye başlayabilirsiniz.
+    </aciklama>
+  </giris>
+  <danisma>
+    <adimlar>
+    HIV/AIDS               Lejyoner              Influenza
+    </adimlar>
+  </danisma>
+	
+  <doktor>
+    <hastalik1>
+      <konusma1>
+Doktor : Şikayetiniz nedir?
+
+Hasta : Uzun süredir ishalim var, vücudumun bazı yerlerinde mor ve kırmızı lekeler var ve ağzımın içinde beyaz yaralar bulunuyor.
+
+Doktor : Sizde HIV/AIDS hastalığı olduğunu düşünüyorum. Test için kanınızı alacağım.
+      </konusma1>
+      <konusma2>
+Doktor : Yaptığımız test sonuçlarına göre sizde HIV/AIDS hastalığı görüldü. Bu combivir ilacını kullanın.
+
+Hasta : Teşekkür ederim.
+      </konusma2>
+      <adimlar>KAN ALMA PROSEDÜRLERİ
+1. Hastaya bilgi ver
+2. El hijyenine dikkat et, eldiven tak.
+3. Ön koşullara dikkat et.(Açlık,Tokluk,Alkol alımı,Kemoterapi)
+4. Kimlik kontrolünü yap ve tüplere ilgili barkotları yapıştır.
+      </adimlar>
+		<adimlar1>
+5. Uygun damar seç
+6. Nabız kontrolü yap (Ven/Arter)
+7. 5-15 cm yukarıya turnike bağla
+			
+		</adimlar1>
+		<adimlar2>
+8. Damarın(Ven) şiştiğinden emin ol
+9. Bölgeyi temizle (%70 alkol ile)
+		</adimlar2>
+		<adimlar3>
+10. Kirli pamuğu çöpe at.		
+11. 45 derecelik açı ile Vacutainer sivri ucunu yavaş ve sürekli (2cm) gir.
+12. Tüpleri tak.
+13. Turnikeyi çıkart ve çöpe at.
+		</adimlar3>
+		<adimlar4>
+14. Vacutainer çıkart.
+15. Kuru spanç ile kanı temizle.
+16. Kuru spançı çöpe at.
+16. Tüpü tüp rafına koyunuz.
+		</adimlar4>
+		<malzemeler>GEREKLİ MALZEMELER
+Turnike
+Spanç
+Alkol
+Vacutanier
+Enjektör
+Tüpler
+Flaster
+		</malzemeler>
+		<bilgi>
+			
+HIV ve AIDS , bağışıklık sistemini zayıflatan bulaşıcı virüslerdir. HIV, cinsel ilişki, kan yolu veya anneden bebeğe bulaşabilir. Virüs, CD4 hücreleri adı verilen beyaz kan hücrelerini enfekte ederek bağışıklık sistemini zayıflatır. AIDS, HIV'in ilerlemiş aşamasıdır; bağışıklık sistemi o kadar zayıflar ki ölümcül enfeksiyonlara ve kansere karşı savunmasız hale gelir.
+
+HIV/AIDS, korunma (güvenli cinsel ilişki, hijyen, güvenli kan transfüzyonları) ve tedavi (antiretroviral ilaçlarla virüsün kontrol altına alınması) önlemleri ile yönetilebilir. Erken tanı ve tedavi, hastalığın etkilerini azaltabilir.
+(Combivir İlacını Butona Dokundur)
+		</bilgi>
+    </hastalik1>
+    <hastalik2>
+      <konusma1>
+Doktor : Şikayetiniz nedir?
+
+Hasta : Nefes darlığı yaşıyorum ve öksürürken ağızımdan kan geliyor.
+
+Doktor : Lejyoner hastalığı olduğundan şüpheleniyorum test için burun sürüntünüzü alacağım.
+      </konusma1>
+      <konusma2>
+Doktor : Yaptığımız test sonuçlarına göre sizde Lejyoner hastalığı bulunuyor. Bu antibiyotik ilacını kullanın.
+
+Hasta : Teşekkür ederim.
+      </konusma2>
+      <adimlar>
+1 : Burun sürüntüsü çubuğuyla sürüntüsünü alınız. (Burun sürüntüsü çubuğunu burna değdir.)
+2 : Sürüntüyü tüpe koy. (Burün sürüntüsü çubuğunu tüpe değdir.)
+3 : Tüpü laboratuvara götür. (Tüpü beyaz küpe dokundur.)
+      </adimlar>
+    </hastalik2>
+  </doktor>
+    <deney>
+        <virus1> 
+            <adim1>
+    Damlalığı temizlemek için 26x'ten 1x'e seyreltilmiş Yıkama Solüsyonunu alın.
+            </adim1>
+			<adim2>
+    11x Konjugat Konsantresi'ni Konjugat Seyreltici ile temiz bir tüpte seyreltin. (Tüpe ikisini döküp damlalık ile karıştırın.)
+» Konstantre : Kırmızı Şişe
+» Seyreltici : Yeşil Kapaklı Şişe
+» Temiz Tüp : Şeffaf Tüp
+      </adim2>
+			<adim3>
+    Kuyuların hepsine 70µl Numune Seyreltici ekleyin.
+» Numune Seyreltici : Mavi Kapaklı Şişe
+			</adim3>
+			<adim4>
+    Kuyulara 30µl numunelerden ekleyin. (Hastadan aldığınız kanı alın.)
+			</adim4>
+          <adim5>
+    Plakayı plaka kapatıcı ile kapatın ve 60 dakika boyunca 37­±2°C'de inkübe edin.
+	Plakayı 4 kez yıkama solüsyonu ile yıkayın.
+          </adim5>
+			<adim6>
+	Kuyulara 100µl Seyreltilmiş Konjugat ekleyin.
+			</adim6>
+			<adim7>
+    Plakayı plaka kapatıcı ile kapatın ve 30 dakika boyunca 37­±2°C'de inkübe edin.
+	Plakayı 6 kez yıkama solüsyonu ile yıkayın.
+			</adim7>
+			<adim8>
+	Kuyulara 100µl TMB Substratı ekleyin.
+			</adim8>
+			<adim9>
+    Plakayı plaka kapatıcı ile kapatın ve 30 dakika boyunca karanlık bir ortamda 18-25°C'de inkübe edin.
+			</adim9>
+			<adim10>
+    100µl Stop Reaktif ekleyerek renk reaksiyonunu durdurun.
+			</adim10>
+			<adim11>
+	Plakayı ELİSA okuyucu ile 450/620 nm'de 2-3 dakika içinde okuyun.
+			</adim11>
+        </virus1>
+	    <virus2>
+            <adimlar>
+    Tüpteki sürüntüyü PCR makinesine yerleştirin.
+
+    PCR makinesini çalıştırın. 
+
+    PCR testinin sonuçlarını inceleyin. 
+
+    Test sonuçlarına göre Lejyoner hastalığına sahip. Antibiyotik ilacını butona götürün.
+            </adimlar>
+        </virus2>
+    </deney>
+</talimatlar>

@@ -1,0 +1,17 @@
+<hastaliklar>
+	<bakteri1>
+		<name> Ibrain Legist </name>
+    <belirti> Öksürme </belirti>
+	</bakteri1>
+  <bakteri2>
+    <name> Godrick Paidman </name>
+    <belirti> Burun Akıntısı </belirti>
+  </bakteri2>
+  <bakteri3>
+    <name> Melina Grace </name>
+    <belirti> Kusma </belirti>
+  </bakteri3>
+  <kan>
+    <bilgi> Kan Al </bilgi>
+  </kan>
+</hastaliklar>

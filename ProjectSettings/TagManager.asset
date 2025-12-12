@@ -1,0 +1,84 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - tutamac
+  - hasta
+  - adamKutusu
+  - kapiKutusu
+  - btn1
+  - btn2
+  - btn3
+  - klavye
+  - kol
+  - tp
+  - gave
+  - kup10
+  - kanmsk
+  - btnrsm
+  - btnGiris
+  - Yikama1x
+  - Yikama26x
+  - NumuneS
+  - KonjugatS
+  - KonjugatK
+  - TMB
+  - StopR
+  - NegatifK
+  - PozitifK
+  - DamlalikSivi
+  - tabak
+  - tupcu
+  - numune
+  - cop
+  - kan
+  - kapakinkube
+  - turnike
+  - barkod
+  - koljektor
+  - tus
+  - tuss
+  - elisatest
+  - tusss
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - Lighting
+  - Ground
+  - Postprocessing
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Fire
+    uniqueID: 3804908061
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0

@@ -1,0 +1,20 @@
+<hasta>
+  <isim1>
+    <name>
+    Hasta_Adı   Hasta_Soyadı </name>
+    <phone> 
+    Telefon Numarası: 5XX XXX XX XX</phone>
+  </isim1>
+  <isim2>
+    <name>
+		Hasta_Adı   Hasta_Soyadı</name>
+    <phone>
+      Telefon Numarası: 5XX XXX XX XX</phone>
+  </isim2>
+  <isim3>
+    <name>
+		Hasta_Adı   Hasta_Soyadı</name>
+    <phone>
+      Telefon Numarası: 5XX XXX XX XX</phone>
+  </isim3>
+</hasta>
