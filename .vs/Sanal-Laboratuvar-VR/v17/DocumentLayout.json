@@ -1,0 +1,74 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Work\\Proje\\Unity\\SanalLaboratuvarVR\\Sanal-Laboratuvar-VR\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74479C23-8AA7-876A-414D-4467C0D6BBCD}|Assembly-CSharp.csproj|d:\\work\\proje\\unity\\sanallaboratuvarvr\\sanal-laboratuvar-vr\\assets\\hastaliklar\\scripts\\xmlaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74479C23-8AA7-876A-414D-4467C0D6BBCD}|Assembly-CSharp.csproj|solutionrelative:assets\\hastaliklar\\scripts\\xmlaccess.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74479C23-8AA7-876A-414D-4467C0D6BBCD}|Assembly-CSharp.csproj|d:\\work\\proje\\unity\\sanallaboratuvarvr\\sanal-laboratuvar-vr\\assets\\leapmotion\\modules\\interactionengine\\scripts\\interactionbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74479C23-8AA7-876A-414D-4467C0D6BBCD}|Assembly-CSharp.csproj|solutionrelative:assets\\leapmotion\\modules\\interactionengine\\scripts\\interactionbehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74479C23-8AA7-876A-414D-4467C0D6BBCD}|Assembly-CSharp.csproj|D:\\Work\\Proje\\Unity\\SanalLaboratuvarVR\\Sanal-Laboratuvar-VR\\assets\\hastaliklar\\xml\\2.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{74479C23-8AA7-876A-414D-4467C0D6BBCD}|Assembly-CSharp.csproj|solutionrelative:assets\\hastaliklar\\xml\\2.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "XMLAccess.cs",
+              "DocumentMoniker": "D:\\Work\\Proje\\Unity\\SanalLaboratuvarVR\\Sanal-Laboratuvar-VR\\Assets\\Hastaliklar\\scripts\\XMLAccess.cs",
+              "RelativeDocumentMoniker": "Assets\\Hastaliklar\\scripts\\XMLAccess.cs",
+              "ToolTip": "D:\\Work\\Proje\\Unity\\SanalLaboratuvarVR\\Sanal-Laboratuvar-VR\\Assets\\Hastaliklar\\scripts\\XMLAccess.cs",
+              "RelativeToolTip": "Assets\\Hastaliklar\\scripts\\XMLAccess.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAYwDwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T11:31:29.244Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InteractionBehaviour.cs",
+              "DocumentMoniker": "D:\\Work\\Proje\\Unity\\SanalLaboratuvarVR\\Sanal-Laboratuvar-VR\\Assets\\LeapMotion\\Modules\\InteractionEngine\\Scripts\\InteractionBehaviour.cs",
+              "RelativeDocumentMoniker": "Assets\\LeapMotion\\Modules\\InteractionEngine\\Scripts\\InteractionBehaviour.cs",
+              "ToolTip": "D:\\Work\\Proje\\Unity\\SanalLaboratuvarVR\\Sanal-Laboratuvar-VR\\Assets\\LeapMotion\\Modules\\InteractionEngine\\Scripts\\InteractionBehaviour.cs",
+              "RelativeToolTip": "Assets\\LeapMotion\\Modules\\InteractionEngine\\Scripts\\InteractionBehaviour.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAABRwCgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T11:29:48.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "2.xml",
+              "DocumentMoniker": "D:\\Work\\Proje\\Unity\\SanalLaboratuvarVR\\Sanal-Laboratuvar-VR\\Assets\\Hastaliklar\\xml\\2.xml",
+              "RelativeDocumentMoniker": "Assets\\Hastaliklar\\xml\\2.xml",
+              "ToolTip": "D:\\Work\\Proje\\Unity\\SanalLaboratuvarVR\\Sanal-Laboratuvar-VR\\Assets\\Hastaliklar\\xml\\2.xml",
+              "RelativeToolTip": "Assets\\Hastaliklar\\xml\\2.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-12-13T11:27:48.156Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
