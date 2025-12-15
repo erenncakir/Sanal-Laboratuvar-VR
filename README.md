@@ -2,7 +2,9 @@
 
 [![Lisans](https://img.shields.io/badge/License-GPLv3-red.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
-**Proje Amacı:** TÜBİTAK yarışmamız için geliştirilen bu proje, sağlık ve tıp fakültesi öğrencilerine **güvenli, düşük maliyetli sanal ortamda** laboratuvar ve klinik prosedürler hakkında interaktif eğitim vermek amacını taşır.
+**Proje Amacı**
+
+TÜBİTAK yarışmamız için geliştirilen bu proje, sağlık ve tıp fakültesi öğrencilerine **güvenli, düşük maliyetli sanal ortamda** laboratuvar ve klinik prosedürler hakkında interaktif eğitim vermek amacını taşır.
 
 ## Proje Hedefi
 
